@@ -73,6 +73,6 @@ export const site: SiteContent = {
     },
   ],
   brand: { logo, symbol, alternativeText: 'Júlia Milagres — psicóloga clínica' },
-  seo: { title: 'Júlia Milagres | Psicóloga clínica', description: 'Conheça Júlia Milagres, psicóloga clínica. Saiba mais sobre o atendimento, esclareça suas dúvidas e encontre o caminho para o primeiro contato.', locale: 'pt-BR', siteUrl: null },
+  seo: { title: 'Júlia Milagres | Psicóloga clínica integrativa em Belo Horizonte', description: 'Psicóloga clínica integrativa (CRP-04/87783). Atendimento on-line e presencial em Belo Horizonte para adultos em fases de sobrecarga, perda ou mudança.', locale: 'pt-BR', siteUrl: null },
   editorialStatus: 'draft', reviewedAt: null,
 }
